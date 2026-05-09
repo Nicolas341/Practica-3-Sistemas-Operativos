@@ -40,7 +40,7 @@ g++ cliente.cpp -o cliente
 ### Ejecutar el servidor
 
 ```bash
-python3 servidor.py
+python3 ServidorCamara.py
 ```
 
 ### Ejecutar el cliente
