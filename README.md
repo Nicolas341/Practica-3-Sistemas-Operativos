@@ -18,19 +18,6 @@ Posteriormente los guarda en un archivo de salida.
 - Linux / WSL
 
 
-## Estructura del proyecto
-
-```text
-.
-├── cliente.cpp
-├── servidor.py
-├── script.sh
-├── temperaturas.txt
-└── README.md
-```
-
-
-
 ## Funcionamiento
 
 Servidor Python → Socket TCP/IP → Cliente C++ → Archivo local
@@ -66,7 +53,7 @@ python3 servidor.py
 
 ## Ejecución automática mediante script
 
-También es posible ejecutar todo el código directamente mediante:
+También se puede ejecutar todo el código directamente mediante:
 
 ```bash
 sh script.sh
